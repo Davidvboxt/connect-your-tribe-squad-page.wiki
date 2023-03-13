@@ -21,10 +21,15 @@ Mijn 2de stap is het ontwerpen van mijn project. Dit zorgt ervoor dat ik een dui
 
 
 ## Bouwen
+Om ervoor te zorgen dat ik alle visitekaartjes kan laten zien is een loop het meest efficiente om te gebruiken. De loop zorgt er namelijk voor dat alle gegevens uit de datebase word gehaald. Dit deed ik doormiddel van een forEach loop, op deze manier: <% squad.members.forEach(member=> { %>. In de loop zorge ik ervoor hoe ik mijn visitekaartje aan de hand van html eruit zou moeten zien. De visitekaartje is gemaakt in een artical. In de artical plaats ik aan de linker kant een <ul> die de lengte van de persoon in de visitekaartje laat zien. Rechts daarvan komt de avatar van de persoon. Dit deed ik met de code <% if (member.avatar) { %>. Deze code haalt de avatar van de persoon uit de datebase en laat die alleen zien als de persoon een avatar heeft. Als de persoon dat niet heeft komt er een default placeholder te voorschijn. 
 
+![image](https://user-images.githubusercontent.com/112856021/224700326-0c86677a-192c-46ae-b342-5a75cef967c9.png)
 
 ## Integreren
-
+Ik heb mijn website live gezet op Cyclic. Daarmee kregen wij een random gegenereerde url. De website is hier te bekijken: https://joyous-deer-shoulder-pads.cyclic.app/?squad=squad-b-2022
 
 ## Testen
+Voor het testen heb ik de Lighthouse test gedaan. Als resultaat heb ik de cijfer 94 behaalt. Het enigste aandachtspunt dat ik kreeg was dat een lang attribuut ontbrak in de html element. Dit heb ik aangepast naar een lang=nl attribuut.
+
+![image](https://user-images.githubusercontent.com/112856021/224702301-1d2ec96e-6b54-41f7-bfec-12d016d075d9.png)
 
